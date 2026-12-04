@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>The Block</title>
+  <link>https://www.theblock.co</link>
+  <description>Fixture with one real item, used for offline builds and tests.</description>
+  <item>
+    <title>NSA urges faster post-quantum shift as crypto weighs Anthropic's lattice research</title>
+    <link>https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534</link>
+    <pubDate>Wed, 02 Dec 2026 19:30:00 +0000</pubDate>
+  </item>
+</channel>
+</rss>

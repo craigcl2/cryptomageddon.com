@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>The Register - Security</title>
+  <id>https://www.theregister.com/security/</id>
+  <updated>2026-12-02T21:00:00Z</updated>
+  <entry>
+    <title type="html">NSA pushes post-quantum cryptography, but quantum computers not the cause</title>
+    <link rel="alternate" type="text/html" href="https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095"/>
+    <id>tag:theregister.com,2026:5314095</id>
+    <updated>2026-12-02T21:00:00Z</updated>
+    <summary type="html">The agency wants post-quantum adoption to accelerate.</summary>
+  </entry>
+  <entry>
+    <title type="html">Fixture item about ransomware, which the keyword filter should drop</title>
+    <link rel="alternate" type="text/html" href="https://www.theregister.com/"/>
+    <id>tag:theregister.com,2026:fixture</id>
+    <updated>2026-12-02T20:00:00Z</updated>
+    <summary type="html">Ransomware gang hits a printer company.</summary>
+  </entry>
+</feed>

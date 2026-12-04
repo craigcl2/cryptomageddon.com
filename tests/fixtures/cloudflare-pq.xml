@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Posts tagged "Post-Quantum"</title>
+  <link>https://blog.cloudflare.com</link>
+  <description>Fixture with one real item, used for offline builds and tests.</description>
+  <item>
+    <title><![CDATA[Post-quantum cryptography is still safe]]></title>
+    <link>https://blog.cloudflare.com/pq-is-still-safe/</link>
+    <guid>https://blog.cloudflare.com/pq-is-still-safe/</guid>
+    <pubDate>Tue, 01 Dec 2026 01:04:14 GMT</pubDate>
+  </item>
+</channel>
+</rss>

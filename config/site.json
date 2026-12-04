@@ -1,0 +1,20 @@
+{
+  "domain": "cryptomageddon.com",
+  "title": "Cryptomageddon",
+  "tagline": "Tracking the race to replace today's encryption before quantum computers can break it.",
+  "description": "Headlines, deadlines and milestones on Q-Day and the move to post-quantum cryptography, updated every three hours.",
+  "base_url": "https://cryptomageddon.com",
+  "sale_contact": "",
+  "sale_url": "",
+  "chains_as_of": "December 2026",
+  "max_age_days": 45,
+  "max_items": 60,
+  "max_per_feed": 8,
+  "keywords": [
+    "quantum", "post-quantum", "postquantum", "quantum-safe", "quantum-resistant",
+    "PQC", "Q-Day", "qubit", "qubits", "CRQC",
+    "ML-KEM", "ML-DSA", "SLH-DSA", "FIPS 203", "FIPS 204", "FIPS 205",
+    "Kyber", "Dilithium", "SPHINCS+", "HQC", "HAWK", "lattice", "lattices",
+    "Shor", "harvest now", "CNSA 2.0", "BIP-360", "BIP 360", "P2MR"
+  ]
+}

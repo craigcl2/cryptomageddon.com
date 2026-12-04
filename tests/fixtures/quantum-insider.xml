@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>The Quantum Insider</title>
+  <link>https://thequantuminsider.com</link>
+  <description>Fixture with one real item, used for offline builds and tests.</description>
+  <item>
+    <title>BTQ Technologies Implements BIP 360 Quantum-Resistant Bitcoin Transactions on Testnet</title>
+    <link>https://thequantuminsider.com/2026/03/20/btq-technologies-implements-bip-360-quantum-resistant-bitcoin-transactions-testnet/</link>
+    <pubDate>Fri, 20 Mar 2026 12:00:00 +0000</pubDate>
+  </item>
+</channel>
+</rss>

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "cloudflare-pq",
+    "name": "Cloudflare",
+    "url": "https://blog.cloudflare.com/tag/post-quantum/rss/",
+    "filter": false
+  },
+  {
+    "id": "postquantum",
+    "name": "PostQuantum.com",
+    "url": "https://postquantum.com/feed/",
+    "filter": false
+  },
+  {
+    "id": "quantum-insider",
+    "name": "The Quantum Insider",
+    "url": "https://thequantuminsider.com/feed/",
+    "filter": true
+  },
+  {
+    "id": "iacr-eprint",
+    "name": "IACR ePrint",
+    "url": "https://eprint.iacr.org/rss/rss.xml",
+    "filter": true
+  },
+  {
+    "id": "google-security",
+    "name": "Google Security Blog",
+    "url": "https://feeds.feedburner.com/GoogleOnlineSecurityBlog",
+    "filter": true
+  },
+  {
+    "id": "schneier",
+    "name": "Schneier on Security",
+    "url": "https://www.schneier.com/feed/atom/",
+    "filter": true
+  },
+  {
+    "id": "register-security",
+    "name": "The Register",
+    "url": "https://www.theregister.com/security/headlines.atom",
+    "filter": true
+  },
+  {
+    "id": "decrypt",
+    "name": "Decrypt",
+    "url": "https://decrypt.co/feed",
+    "filter": true
+  },
+  {
+    "id": "the-block",
+    "name": "The Block",
+    "url": "https://www.theblock.co/rss.xml",
+    "filter": true
+  },
+  {
+    "id": "bitcoin-optech",
+    "name": "Bitcoin Optech",
+    "url": "https://bitcoinops.org/feed.xml",
+    "filter": true
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "QRL",
+    "status": "Built in",
+    "note": "Launched in 2018 with XMSS, a hash-based post-quantum signature scheme.",
+    "url": "https://www.theqrl.org/"
+  },
+  {
+    "name": "Algorand",
+    "status": "Partial",
+    "note": "Signs its state proofs with Falcon, a post-quantum scheme. Everyday account signatures are still classical.",
+    "url": "https://spectrum.ieee.org/amp/quantum-safe-crypto-2676710708"
+  },
+  {
+    "name": "Bitcoin",
+    "status": "Proposal",
+    "note": "BIP-360 (Pay-to-Merkle-Root) is a draft merged in February 2026. Nothing is activated yet.",
+    "url": "https://postquantum.com/quantum-threat-crypto/fixing-bitcoin-pqc-migration/"
+  }
+]

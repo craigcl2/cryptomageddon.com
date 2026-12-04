@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${title} – Q-Day and post-quantum cryptography news</title>
+<meta name="description" content="${description}">
+<link rel="canonical" href="${base_url}/">
+<link rel="alternate" type="application/rss+xml" title="${title} headlines" href="/feed.xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="${title}">
+<meta property="og:description" content="${description}">
+<meta property="og:url" content="${base_url}/">
+<meta name="theme-color" content="#F4C20D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Public+Sans:wght@400;600;700&display=swap">
+<style>
+${css}
+</style>
+</head>
+<body>
+<header class="masthead wrap">
+  <h1><span class="sr-only">Cryptomageddon</span><span class="scramble" aria-hidden="true" data-scramble>Cryptomageddon</span></h1>
+  <p class="tagline">${tagline}</p>
+</header>
+
+<section class="clock" aria-labelledby="clock-h">
+  <div class="wrap">
+    <h2 id="clock-h" class="sr-only">Deadlines</h2>
+    ${hero_clock}
+    ${more_clocks}
+  </div>
+</section>
+
+<main class="wrap columns">
+  <section class="news" aria-labelledby="news-h">
+    <h2 id="news-h">Latest headlines</h2>
+    <p class="meta">Updated <time datetime="${updated_iso}" data-local>${updated_label}</time>. <a href="/feed.xml">Follow by RSS</a></p>
+    ${headlines}
+  </section>
+
+  <aside class="road" aria-labelledby="road-h">
+    <h2 id="road-h">The road to Q-Day</h2>
+    <p class="intro">Q-Day is the day a quantum computer can break the public-key encryption most of the internet runs on. These milestones move it closer or buy time.</p>
+    ${timeline}
+  </aside>
+</main>
+
+<section class="wrap chains" aria-labelledby="chains-h">
+  <h2 id="chains-h">Are blockchains ready?</h2>
+  <p class="intro">Most blockchains sign transactions with elliptic-curve keys, which a large enough quantum computer could break. Status as of ${chains_asof}.</p>
+  <table>
+    <thead><tr><th scope="col">Chain</th><th scope="col">Post-quantum status</th><th scope="col">Details</th></tr></thead>
+    <tbody>
+${chains}
+    </tbody>
+  </table>
+</section>
+
+<footer class="wrap foot">
+  ${sale}
+  <p>Headlines link to their original publishers. Cryptomageddon collects them from public feeds every three hours; the timeline, deadlines and blockchain table are kept by hand.</p>
+  <p>&copy; ${year} cryptomageddon.com</p>
+</footer>
+<script>
+${js}
+</script>
+</body>
+</html>

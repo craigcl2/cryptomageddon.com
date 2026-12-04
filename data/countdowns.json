@@ -1,0 +1,13 @@
+[
+  {
+    "date": "2031-01-01",
+    "label": "until RSA and elliptic-curve cryptography are deprecated",
+    "note": "NIST's final transition plan deprecates them at all approved key sizes after 2030.",
+    "url": "https://postquantum.com/security-pqc/nist-ir-8547-final/"
+  },
+  {
+    "date": "2030-01-01",
+    "label": "until the end of 2029, Google's own migration deadline",
+    "url": "https://siliconangle.com/?p=846569"
+  }
+]

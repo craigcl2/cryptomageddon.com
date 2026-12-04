@@ -1,0 +1,79 @@
+[
+  {
+    "date": "2026-12-02",
+    "title": "NSA urges an immediate push to post-quantum cryptography",
+    "note": "The advisory cites cryptographic discoveries that AI companies disclosed to the government. A joint NSA, CISA and ONCD statement says recent AI advances pose no immediate, widespread threat to current encryption.",
+    "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+    "kind": "policy"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Anthropic publishes lattice research touching ML-KEM and ML-DSA",
+    "note": "Four papers propose new quantum strategies against the math behind both standards. Cloudflare's analysis calls the work purely theoretical, with no effect on deployed systems.",
+    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "kind": "ai"
+  },
+  {
+    "date": "2026-10-29",
+    "title": "Alice & Bob: 22,593 cat qubits could break RSA-2048 in about three days",
+    "note": "A new resource estimate. No one can build those qubits yet.",
+    "url": "https://postquantum.com/security-pqc/alice-bob-rsa-2048-cat-qubits/",
+    "kind": "quantum"
+  },
+  {
+    "date": "2026-10",
+    "title": "NIST finalizes its post-quantum transition plan",
+    "note": "RSA and elliptic-curve cryptography are deprecated at all approved key sizes after 2030.",
+    "url": "https://postquantum.com/security-pqc/nist-ir-8547-final/",
+    "kind": "standards"
+  },
+  {
+    "date": "2026-07-28",
+    "title": "Claude Mythos Preview finds an attack on the HAWK signature scheme",
+    "note": "HAWK is a post-quantum candidate still in NIST's process; the same release improved an attack on reduced-round AES. Anthropic says neither result affects production systems.",
+    "url": "https://anthropic.com/research/discovering-cryptographic-weaknesses",
+    "kind": "ai"
+  },
+  {
+    "date": "2026-05",
+    "title": "Draft White House order would set a 2030 federal deadline",
+    "note": "Nextgov/FCW reported a draft executive order requiring agencies to move key establishment to post-quantum cryptography by December 31, 2030.",
+    "url": "https://postquantum.com/post-quantum/pqc-timeline-compression/",
+    "kind": "policy"
+  },
+  {
+    "date": "2026-03",
+    "title": "Google sets 2029 as its own migration deadline",
+    "note": "",
+    "url": "https://siliconangle.com/?p=846569",
+    "kind": "industry"
+  },
+  {
+    "date": "2026-02",
+    "title": "BIP-360 merged into Bitcoin's proposal repository as a draft",
+    "note": "It proposes Pay-to-Merkle-Root, Bitcoin's first quantum-resistant output type. It has not been activated.",
+    "url": "https://postquantum.com/quantum-threat-crypto/fixing-bitcoin-pqc-migration/",
+    "kind": "crypto"
+  },
+  {
+    "date": "2025-05",
+    "title": "RSA-2048 estimate falls below one million qubits",
+    "note": "Craig Gidney of Google Quantum AI estimated that fewer than one million noisy physical qubits could factor RSA-2048 in under a week.",
+    "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-cryptanalysis-assumption-horizon-202610/",
+    "kind": "quantum"
+  },
+  {
+    "date": "2024-08",
+    "title": "NIST publishes the first post-quantum standards",
+    "note": "FIPS 203 (ML-KEM), FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA).",
+    "url": "https://www.pwc.com/gx/en/issues/cybersecurity/preparing-for-q-day.html",
+    "kind": "standards"
+  },
+  {
+    "date": "1994",
+    "title": "Shor's algorithm",
+    "note": "Peter Shor shows that a large enough quantum computer could factor numbers and solve discrete logarithms, the math behind RSA and elliptic-curve cryptography.",
+    "url": "https://en.wikipedia.org/wiki/Shor%27s_algorithm",
+    "kind": "quantum"
+  }
+]
