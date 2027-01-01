@@ -222,7 +222,6 @@ h2 {
   color: var(--ink-soft);
 }
 .foot p { max-width: 44rem; margin: 0 0 .5rem; }
-.foot .sale { font-size: 1rem; font-weight: 600; color: var(--ink); }
 
 /* Wider screens -------------------------------------------------------- */
 

@@ -343,19 +343,6 @@ def render_chains(chains) -> str:
     return "\n".join(rows)
 
 
-def render_sale(site) -> str:
-    target = site.get("sale_url") or ""
-    contact = site.get("sale_contact") or ""
-    if contact and not target:
-        target = f"mailto:{contact}?subject=" + urllib.parse.quote(f"Inquiry about {site['domain']}")
-    if not target:
-        return ""
-    if not (target.startswith("mailto:") or safe_url(target)):
-        return ""
-    return (f'<p class="sale">{esc(site["domain"])} is available for acquisition. '
-            f'<a href="{esc(target)}">Make an inquiry</a></p>')
-
-
 def render_rss(items, site, now) -> bytes:
     rss = ET.Element("rss", version="2.0")
     ch = ET.SubElement(rss, "channel")
@@ -403,7 +390,6 @@ def build(out_dir: Path, now: dt.datetime, offline: bool = False,
         timeline=render_timeline(timeline),
         chains=render_chains(chains),
         chains_asof=esc(site.get("chains_as_of", "")),
-        sale=render_sale(site),
         year=now.year,
     )
 

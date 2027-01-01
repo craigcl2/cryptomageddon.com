@@ -7,7 +7,7 @@ Cloudflare Pages. The script uses only the Python standard library, so there is 
 
 ```
 build.py                 the generator
-config/site.json         title, tagline, keywords, limits, for-sale contact
+config/site.json         title, tagline, keywords, limits
 config/feeds.json        the feeds ("filter": true = keep only items matching the keywords)
 data/timeline.json       "The road to Q-Day" milestones (hand-kept)
 data/countdowns.json     the yellow deadline clock (first entry is the big one)
@@ -43,13 +43,9 @@ tests/                   unit tests + offline feed fixtures
    to the two Cloudflare gives you. You can also transfer the registration to Cloudflare Registrar,
    but you don't have to.
 
-6. **Optional but worth it for the sale:** turn on Cloudflare **Web Analytics** for the Pages project.
-   It's free, uses no cookies, and gives you traffic numbers to show buyers. The CSP in `static/_headers`
+6. **Optional:** turn on Cloudflare **Web Analytics** for the Pages project.
+   It's free, uses no cookies, and shows how many people visit. The CSP in `static/_headers`
    already allows its script.
-
-7. **When you're ready to sell,** put your email in `"sale_contact"` (or a Sedo/Afternic listing URL in
-   `"sale_url"`) in `config/site.json`. A one-line "available for acquisition" notice then appears in the footer.
-   It stays hidden while both fields are empty.
 
 ## Day-to-day
 
